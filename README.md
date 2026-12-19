@@ -16,26 +16,26 @@
   </a>
 </h1>
 
-### 👋 Hi, I'm Muterornament
+### Hi, I'm Muterornament
 
-- 🛠️ I build software, developer tools, and experiments.
-- 🌱 Always learning something new.
-- 📚 I share projects, source code, and ideas.
-- 💻 Find my work at [github.com/Muterornament](https://github.com/Muterornament)
+-  I build software, developer tools, and experiments.
+-  Always learning something new.
+-  I share projects, source code, and ideas.
+-  Find my work at [github.com/Muterornament](https://github.com/Muterornament)
 
-> ## 📌 Goals
+> ## Goals
 >
-> ### 📚 Share Work & Knowledge
+> ### Share Work & Knowledge
 > * Share projects, source code, and technical write-ups.
 > * Help others by answering questions and contributing to solutions.
 > * Keep READMEs and documentation clear and high quality.
 >
-> ### 🔍 Learn from the Community
+> ### Learn from the Community
 > * Explore and follow interesting open-source projects.
 > * Study other codebases to pick up better techniques.
 > * Join discussions, collaborate, and keep learning every day.
 
-<h2 align="center">Programming Languages 💻</h2>
+<h2 align="center">Programming Languages</h2>
 <p align="center">
 
 [![Programming Languages](https://skillicons.dev/icons?i=html,css,js,ts,c,cpp,rust,py,go)]()
@@ -49,14 +49,14 @@
 
 </p>
 
-<h2 align="center">Databases 🗂️</h2>
+<h2 align="center">Databases</h2>
 <p align="center">
 
 [![Databases](https://skillicons.dev/icons?i=mysql,sqlite,mongodb,postgres)]()
 
 </p>
 
-<h2 align="center">Dev Tools ⚙️</h2>
+<h2 align="center">Dev Tools</h2>
 <p align="center">
 
 [![Dev Tools](https://skillicons.dev/icons?i=windows,linux,ubuntu,docker,git,vscode,figma,postman,vercel)]()
@@ -65,7 +65,7 @@
 
 <div align="center">
 
-<h2>GitHub Stats ✅</h2>
+<h2>GitHub Stats</h2>
 
 | Trophies | Stats |
 |---|---|
