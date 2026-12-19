@@ -42,7 +42,7 @@
 
 </p>
 
-<h2 align="center">Frameworks & Libraries 📚</h2>
+<h2 align="center">Frameworks & Libraries</h2>
 <p align="center">
 
 [![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,vite)]()
