@@ -76,13 +76,4 @@
 | ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=Muterornament&layout=compact&langs_count=10&theme=tokyonight) | ![Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Muterornament&theme=tokyonight) |
 
 <br>
-
-<h2>Contribution Snake 🐍</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muterornament/Muterornament/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Muterornament/Muterornament/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Muterornament/Muterornament/output/github-snake.svg" />
-</picture>
-
 </div>
